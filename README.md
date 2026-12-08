@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 🖖, I'm Gustavo<br>🌱 I’m currently learning C# API development<br>
+Hi 🖖, I'm Gustavo<br>🌱 I’m currently learning DevSecOps<br>
 
 
 ## 🌐 Socials:
